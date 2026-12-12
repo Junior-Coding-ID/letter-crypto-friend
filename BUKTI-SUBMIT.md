@@ -1,31 +1,28 @@
-# Bukti — Letter v2
+# BUKTI-SUBMIT — Letter v3 (belum submit)
 
-Bounty: `u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b`
-https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b
+- Slug: `u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b`
+- Status: **BELUM di-submit, BELUM di-push** (sesuai perintah build ini).
+- Tanggal build: 12 Des 2026 (sapuan 13:00 WIB)
 
-## Gate results (from parent brief)
+## Entry (persis, satu paragraf, 544 karakter)
 
-- Blind duel: **2-0** (v2 beat the previous entry in both rounds)
-- Duplicate check: **0** duplicates found
-- Previous entry (R1): rank **2099 / 2851**
+Hey, I heard the trade went against you, and I'm sorry. If you're feeling that itch to fix it before midnight just so you stop feeling stupid, I get it. After my first real loss in crypto, I stayed up past 2 AM jumping into another coin on a half-dead phone because I hated going to bed down. That second move hurt way worse than the first, and I still showed up to work wrecked. The first mistake is rarely what breaks you—it's the rush to erase the embarrassment the same night. Call me later if you want, and we can talk about anything else.
 
-## Local test results (this rebuild session, 12 Dec 2026)
+## Build bertahap
 
-Built clean-room in stages: `main.ts` v1 (basic length self-check) →
-tested → edited for stronger self-checks (exactly 3 paragraphs,
-non-blank, no leading/trailing whitespace; entry text unchanged) →
-tested again.
+1. `main.ts` v1 — Node-only (tanpa dependensi), menulis entry ke
+   `/output/entry.txt` (override lokal: `ENTRY_OUTPUT=...`), self-check
+   panjang 1–700 + satu paragraf.
+2. Tes v1 ke `/tmp/letter-v3-entry.txt`: 544 char / 546 byte,
+   sha256 `2f11f4a1cdd42630d7480d7b44007d65a9890a5bc0074d877be3c57620cd7c58`.
+3. EDIT `main.ts` — self-check diperkuat: persis 544 char / 546 byte,
+   105 kata, 6 kalimat, tepat 1 em dash (`you—it's`, bukan hyphen),
+   tanpa non-ASCII lain, tanpa spasi ganda/newline, awalan & akhiran persis.
+4. Tes 2x sesudah edit: `/tmp/letter-v3-run1.txt` dan
+   `/tmp/letter-v3-run2.txt` — `cmp` byte-identical, sha256 keduanya sama
+   dengan v1: `2f11f4a1cdd42630d7480d7b44007d65a9890a5bc0074d877be3c57620cd7c58`.
 
-Test method: copied `main.ts` to `/tmp/letter-v2-test/`, replaced
-`/output/entry.txt` with a temp path, ran with Node v24.22.1.
+## Catatan byte
 
-- v1 run: `wrote 612 chars` — 612 bytes, 3 paragraphs ✓
-- v2 run 1: `wrote 612 chars` ✓
-- v2 run 2: `wrote 612 chars` ✓
-- Run 1 vs run 2: **byte-identical** (`cmp` clean)
-- Entry length: **612 chars**, 3 paragraphs, no trailing newline
-- sha256 of `/output/entry.txt` content:
-  `c49fcfa7197607f5c4148e4b7d6e10ad36011ee754bd64dfa6234c1582715711`
-  (identical across v1 and both v2 runs)
-
-No submission and no GitHub push were made in this session.
+544 karakter = 546 byte UTF-8 karena em dash `—` (U+2014) = 3 byte.
+Tidak ada newline di akhir file entry.

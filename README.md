@@ -1,31 +1,36 @@
-# Write the Letter a Friend Needs After a Crypto Loss
-[![Competition](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![Rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Junior-Coding-ID/letter-crypto-friend/rank.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![Reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Junior-Coding-ID/letter-crypto-friend/reward.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+# Letter v3
 
-A short letter entry for the make.fun bounty:
-https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/Node-only%2C%20no%20deps-brightgreen.svg)](main.ts)
+[![Entry](https://img.shields.io/badge/entry-544%20chars-blue.svg)](BUKTI-SUBMIT.md)
 
-## Entry text
+make.fun slug: `u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b`
 
-Hey, I know that hollow feeling when a coin drops and you realize you don't even know what you bought.
+A single-paragraph letter (544 characters, 105 words, 6 sentences) to a friend
+after a losing trade — written from the writer's own first real crypto loss,
+naming the 2 AM revenge-trade urge without lecturing, and ending with an open
+door to talk about anything else.
 
-My first crypto mess was buying one a coworker swore by over lunch. I copied the name in the parking lot without reading a word. Two weeks later it dropped in half, and I sat there stuck because I had no idea what I was holding. After that I stopped buying anything I couldn't explain out loud in plain words.
+## Run
 
-It stings, and it's okay to be mad at yourself for a bit. You're still learning, not hopeless. Next time a coin sounds good, take ten minutes to read what it does first, and text me what you think.
-
-## How to run
-
-Requires Node.js (with TypeScript type-stripping support, Node 22.6+ / 23+).
+Node-only, no dependencies (Node 24 type-stripping runs the `.ts` directly):
 
 ```sh
 node main.ts
+# writes the exact entry to /output/entry.txt
 ```
 
-This validates the entry (non-blank, 1-700 characters, exactly 3 paragraphs
-separated by blank lines), creates `/output`, and writes the entry text to
-`/output/entry.txt` as UTF-8 with no trailing newline added beyond the text
-itself.
+Local test override:
+
+```sh
+ENTRY_OUTPUT=/tmp/letter-v3-entry.txt node main.ts
+```
+
+`main.ts` self-checks before writing: 1–700 length window, exact 544 chars /
+546 UTF-8 bytes (the single em dash in `you—it's` is 3 bytes), single
+paragraph, no double spaces, exact opening/ending, exactly one em dash and no
+other non-ASCII, 105 words, 6 sentences. Any drift throws and nothing is
+written.
 
 ## License
 
