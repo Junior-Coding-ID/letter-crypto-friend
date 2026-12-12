@@ -1,4 +1,7 @@
 # Write the Letter a Friend Needs After a Crypto Loss
+[![Competition](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![Rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Junior-Coding-ID/letter-crypto-friend/rank.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![Reward](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Junior-Coding-ID/letter-crypto-friend/reward.svg)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
 
 A short letter entry for the make.fun bounty:
 https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b
